@@ -1,0 +1,14 @@
+# Trained model artifacts (kept on Modal volume `so101-outputs`, not in git)
+baseline-checkpoint-final/
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

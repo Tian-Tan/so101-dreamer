@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "so101_dreamer"
+version = "0.1.0"
+description = "Synthetic trajectory generation for SO-101 VLA fine-tuning (CS288 final project)."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+synthesis = [
+    "scipy",
+    "dtw-python",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
